@@ -8,9 +8,48 @@
 ## 1.2 Software required ## 
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 * [Serial Plot](https://hackaday.io/project/5334-serialplot-realtime-plotting-software)
-## First Step ## 
+## Configure micro USB OTG port ## 
 * Plug the board to a power supply
 * Plug the micro USB cable at the micro USB OTG port
 
-![](images/img1.png)
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/img1.png)
 
+* Open PuTTY and connect the board with IP address
+* Insert login: "root"
+* Insert password: "root"
+* Configure the micro USB OTG port with the following command
+
+`cd /sys/kernel/config/usb_gadget`
+
+`mkdir g1`
+
+`cd g1`
+
+`echo "0x1d6b" > idVendor`
+
+`echo "0x0104" > idProduct`
+
+`mkdir strings/0x409`
+
+`echo "0123456789" > strings/0x409/serialnumber`
+
+`echo "Foo Inc." > strings/0x409/manufacturer`
+
+`echo "Bar Gadget" > strings/0x409/product`
+
+`mkdir functions/acm.GS0`
+
+`mkdir configs/c.1`
+
+`mkdir configs/c.1/strings/0x409`
+
+`echo "CDC 2xACM+ECM" > configs/c.1/strings/0x409/configuration`
+
+`ln -s functions/acm.GS0 configs/c.1`
+
+`ls /sys/class/udc/`
+
+`echo "c0040000.dwc2otg" > UDC`
+
+* Open Device manager to see the name of serial port
+* Open "Serial Plot" and select the serial port COMX with baudrate set to 115200
