@@ -53,3 +53,6 @@
 
 * Open Device manager to see the name of serial port
 * Open "Serial Plot" and select the serial port COMX with baudrate set to 115200
+
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/SerialPlot.JPG)
+
