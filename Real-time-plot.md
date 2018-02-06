@@ -67,7 +67,7 @@
 
 * Run the project
 
-`# ./real_time_plot /dev/ttySACX`
+`# ./real_time_plot /dev/ttyGS0`
 
 You should see this menù:
 
