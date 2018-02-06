@@ -50,7 +50,7 @@
 ## 1.3 Upload the .c, .h and CMakeLists.txt files to the board ## 
 * Open "Git Bash" and clone the repository real_time_plot on the board
 
-`$ git clone repository URL` 
+`$ git clone <repository URL>` 
 
 ## 1.4 Build the project ##
 * Open the terminal and open the directory before created
