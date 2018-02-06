@@ -63,7 +63,7 @@
 
 `# make`
 
-![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5_make.JPG)
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5_make2.JPG)
 
 * Run the project
 
