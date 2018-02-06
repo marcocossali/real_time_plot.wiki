@@ -81,6 +81,6 @@ You should see this menù:
 
 * After run, select the choice from the menù and see the result to "Serial Plot"
 
-![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.6_plot.JPG)
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.6_plot2.JPG)
 
 
