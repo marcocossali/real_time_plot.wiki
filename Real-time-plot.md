@@ -13,7 +13,7 @@
 * Plug the board at the power supply
 * Plug the micro USB cable at the micro USB OTG port
 
-![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/img1.png)
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.3_img1.png)
 
 * Open PuTTY and connect the board with IP address
 * Insert login: "root"
@@ -68,13 +68,22 @@
 
 `cmake .`
 
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5_cmake.JPG)
+
 `make`
+
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5_make.JPG)
+
 
 * Run the project
 
 `./real_time_plot /dev/ttySACX`
 
+You should see this menù:
+
+
+
 * Open "Serial Plot" and select the serial port COMX with baudrate set to 115200
 
-![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/SerialPlot.JPG)
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.6_SerialPlot.JPG)
 
