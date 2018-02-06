@@ -8,9 +8,9 @@
 ## 1.2 Software required ## 
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 * [Serial Plot](https://hackaday.io/project/5334-serialplot-realtime-plotting-software)
-
-## Configure micro USB OTG port ## 
-* Plug the board to a power supply
+* [WinSCP](https://winscp.net/eng/download.php)
+## 1.3 Configure micro USB OTG port ## 
+* Plug the board at the power supply
 * Plug the micro USB cable at the micro USB OTG port
 
 ![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/img1.png)
@@ -50,9 +50,30 @@
 
 `ls /sys/class/udc/`
 
-`echo "c0040000.dwc2otg" > UDC`
+`echo "c0040000.dwc2otg" > UDC` 
 
-* Open Device manager to see the name of serial port
+* Open Control panel > Device manager to see the name of serial port
+
+## 1.4 Upload the .c, .h and CMakeLists.txt files to the board ## 
+* Open WinSCP and connect the board 
+
+* In root folder, create a new directory (ex: real_time_plot_project)
+
+* Upload the file .c, .h and CMakeLists
+
+## 1.5 Build the project ##
+* Open the terminal and open the directory before created
+
+* Build the project
+
+`cmake .`
+
+`make`
+
+* Run the project
+
+`./real_time_plot /dev/ttySACX`
+
 * Open "Serial Plot" and select the serial port COMX with baudrate set to 115200
 
 ![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/SerialPlot.JPG)
