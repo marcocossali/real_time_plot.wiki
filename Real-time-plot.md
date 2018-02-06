@@ -80,7 +80,7 @@
 
 You should see this menù:
 
-![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5menu.JPG)
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5_menu.JPG)
 
 ## 1.6 Plot the datas from sensor on a graph with "Serial Plot" ##
 
@@ -89,4 +89,7 @@ You should see this menù:
 ![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.6_SerialPlot.JPG)
 
 * After run, select the choice from the menù and see the result to "Serial Plot"
+
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.6_plot.JPG)
+
 
