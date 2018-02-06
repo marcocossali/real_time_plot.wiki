@@ -44,7 +44,7 @@
 
 `mkdir configs/c.1/strings/0x409`
 
-`echo "CDC 2xACM+ECM" > configs/c.1/strings/0x409/configuration`
+`echo "ACM" > configs/c.1/strings/0x409/configuration`
 
 `ln -s functions/acm.GS0 configs/c.1`
 
