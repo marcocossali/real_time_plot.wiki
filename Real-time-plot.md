@@ -81,6 +81,7 @@
 
 You should see this menù:
 
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5_menu.JPG)
 
 
 * Open "Serial Plot" and select the serial port COMX with baudrate set to 115200
