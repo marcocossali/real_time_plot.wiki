@@ -53,7 +53,7 @@
 `$ git clone <repository URL>` 
 
 ## 1.4 Build the project ##
-* Open the terminal and open the directory before created
+* Open the terminal and open the repository before created with "git clone" command
 
 * Build the project
 
