@@ -74,17 +74,19 @@
 
 ![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5_make.JPG)
 
-
 * Run the project
 
 `./real_time_plot /dev/ttySACX`
 
 You should see this menù:
 
-![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5_menu.JPG)
+![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.5menu.JPG)
 
+## 1.6 Plot the datas from sensor on a graph with "Serial Plot" ##
 
 * Open "Serial Plot" and select the serial port COMX with baudrate set to 115200
 
 ![](https://raw.githubusercontent.com/wiki/marcocossali/real_time_plot/images/1.6_SerialPlot.JPG)
+
+* After run, select the choice from the menù and see the result to "Serial Plot"
 
